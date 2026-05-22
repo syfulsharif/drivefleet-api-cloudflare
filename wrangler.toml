@@ -1,0 +1,17 @@
+name = "drivefleet-backend"
+main = "src/worker.ts"
+compatibility_date = "2026-05-22"
+compatibility_flags = ["nodejs_compat"]
+type = "javascript"
+
+[build]
+upload = { format = "modules" }
+
+[dev]
+port = 8787
+
+[vars]
+# Use wrangler secrets for sensitive values instead of storing them here.
+# Example:
+# wrangler secret put JWT_SECRET
+# wrangler secret put MONGODB_DATA_API_KEY
